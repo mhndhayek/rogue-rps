@@ -1,0 +1,11 @@
+{
+  "name": "rogue-rps-tooling",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tools/run-tests.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
